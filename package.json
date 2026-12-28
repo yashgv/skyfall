@@ -1,0 +1,21 @@
+{
+  "name": "skyfall",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "cine": "node tools/cinematic/server.mjs 8765"
+  },
+  "dependencies": {
+    "next": "16.1.6",
+    "react": "19.2.4",
+    "react-dom": "19.2.4"
+  },
+  "devDependencies": {
+    "@types/node": "20.19.33",
+    "@types/react": "19.2.14",
+    "typescript": "5.9.3"
+  }
+}
