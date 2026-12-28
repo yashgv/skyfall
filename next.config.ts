@@ -1,12 +1,12 @@
 import type { NextConfig } from "next";
 
-// No 'unsafe-eval': three.js (the only CDN library the page loads) never evaluates strings. 'unsafe-inline' stays for
-// scripts because the simulator is a single-file page.
+// No 'unsafe-eval': three.js never evaluates strings. 'unsafe-inline' stays for scripts because the simulator is a
+// single-file page. three.js and the fonts are served from this site; the two CDNs are only fallbacks for three.js.
 const csp = [
   "default-src 'self'",
-  "script-src 'self' 'unsafe-inline' https://cdnjs.cloudflare.com",
-  "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com",
-  "font-src 'self' data: https://fonts.gstatic.com https://cdnjs.cloudflare.com",
+  "script-src 'self' 'unsafe-inline' https://cdnjs.cloudflare.com https://cdn.jsdelivr.net",
+  "style-src 'self' 'unsafe-inline'",
+  "font-src 'self' data:",
   "img-src 'self' data: blob: https:",
   "media-src 'self' data: blob: https:",
   "connect-src 'self' https: wss:",
@@ -28,11 +28,8 @@ const securityHeaders = [
 ];
 
 const nextConfig: NextConfig = {
-  // the simulator page is read from disk by /fs, which also strips it with the terser that ships inside Next:
-  // make sure both reach a traced (serverless) deployment ("/" is a rewrite to /fs)
-  outputFileTracingIncludes: {
-    "/fs": ["./flight.html", "./node_modules/next/dist/compiled/terser/**/*"],
-  },
+  // the simulator page is prerendered from flight.html at build time by /fs ("/" is a rewrite to it)
+  poweredByHeader: false,
   async rewrites() {
     return [{ source: "/", destination: "/fs" }];
   },
@@ -44,6 +41,15 @@ const nextConfig: NextConfig = {
       {
         source: "/skyfall/:path*",
         headers: [{ key: "Cache-Control", value: "public, max-age=86400, stale-while-revalidate=604800" }],
+      },
+      {
+        source: "/brand/:path*",
+        headers: [{ key: "Cache-Control", value: "public, max-age=86400, stale-while-revalidate=604800" }],
+      },
+      // versioned by file name
+      {
+        source: "/vendor/:path*",
+        headers: [{ key: "Cache-Control", value: "public, max-age=31536000, immutable" }],
       },
     ];
   },

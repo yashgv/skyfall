@@ -10,7 +10,7 @@ import { fileURLToPath, pathToFileURL } from 'node:url';
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 const PORT = +(process.argv[2] || process.env.CINE_PORT || 8765);
 const CACHE = process.env.CINE_CACHE || path.join(ROOT, 'node_modules/.cache/cinematic');
-const MIME = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.mjs': 'text/javascript', '.json': 'application/json', '.png': 'image/png', '.jpg': 'image/jpeg', '.css': 'text/css', '.wasm': 'application/wasm' };
+const MIME = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.mjs': 'text/javascript', '.json': 'application/json', '.png': 'image/png', '.jpg': 'image/jpeg', '.css': 'text/css', '.svg': 'image/svg+xml', '.webp': 'image/webp', '.woff2': 'font/woff2', '.wasm': 'application/wasm' };
 
 // the route only uses the standard Request/Response: transpile it once and call its GET
 async function loadRoute() {
@@ -37,7 +37,7 @@ http.createServer(async (req, res) => {
       return res.end(Buffer.from(await r.arrayBuffer()));
     }
     if (p === '/' || p === '/fs') p = '/flight.html';
-    let file = p.startsWith('/skyfall/') ? path.join(ROOT, 'public', p) : path.join(ROOT, p);
+    let file = /^\/(skyfall|brand|vendor)\//.test(p) ? path.join(ROOT, 'public', p) : path.join(ROOT, p);
     file = path.normalize(file);
     if (!file.startsWith(ROOT)) return send(res, 403, 'text/plain', 'forbidden');
     if (!fs.existsSync(file) || fs.statSync(file).isDirectory()) return send(res, 404, 'text/plain', 'not found');

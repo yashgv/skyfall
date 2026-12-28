@@ -4,30 +4,42 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
 <meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes">
-<title>Skyfall Flight Simulator</title>
-<meta name="description" content="A real-world flight simulator in your browser: satellite imagery on real terrain, real runways with ILS and a 6-DOF flight model for ten aircraft.">
-<link rel="canonical" href="https://www.yashvarma.in/fs">
-<meta property="og:title" content="Skyfall Flight Simulator">
-<meta property="og:description" content="Fly anywhere on Earth at full scale: satellite imagery, real terrain and runways, and ten aircraft from a Skyhawk to the A380, Concorde and F-22. Runs in the browser.">
-<meta property="og:url" content="https://www.yashvarma.in/fs">
-<meta property="og:image" content="https://www.yashvarma.in/images/playground/skyfall-og.jpg">
+<title>Skyfall: fly anywhere on Earth</title>
+<meta name="description" content="A real-world flight simulator in your browser. Satellite imagery on real terrain, real runways with ILS, live weather and traffic, and ten aircraft from a Skyhawk to Concorde.">
+<meta name="application-name" content="Skyfall"><meta name="apple-mobile-web-app-title" content="Skyfall"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="theme-color" content="#11151a">
+<!-- %SITE_URL% is filled in by src/app/fs/route.ts -->
+<link rel="canonical" href="%SITE_URL%/">
+<link rel="icon" href="/favicon.ico" sizes="32x32"><link rel="icon" href="/brand/icon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/brand/apple-touch-icon.png"><link rel="manifest" href="/site.webmanifest">
+<meta property="og:title" content="Skyfall: fly anywhere on Earth">
+<meta property="og:description" content="A real-world flight simulator in your browser. Satellite imagery on real terrain, real runways with ILS, live weather and traffic, and ten aircraft from a Skyhawk to Concorde.">
+<meta property="og:url" content="%SITE_URL%/">
+<meta property="og:image" content="%SITE_URL%/brand/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Skyfall Flight Simulator: an airliner over real satellite terrain">
+<meta property="og:image:alt" content="The Skyfall logo beside a Skyfall airliner in flight, captured in the simulator">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="Yash Varma Portfolio">
+<meta property="og:site_name" content="Skyfall">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Skyfall Flight Simulator">
-<meta name="twitter:description" content="A real-world flight simulator in your browser: satellite imagery, real terrain and runways, ten aircraft.">
-<meta name="twitter:image" content="https://www.yashvarma.in/images/playground/skyfall-og.jpg">
+<meta name="twitter:title" content="Skyfall: fly anywhere on Earth">
+<meta name="twitter:description" content="A real-world flight simulator in your browser. Satellite imagery on real terrain, real runways with ILS, live weather and traffic, and ten aircraft from a Skyhawk to Concorde.">
+<meta name="twitter:image" content="%SITE_URL%/brand/og.jpg">
 <meta name="twitter:creator" content="@yashvarma_in">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"WebApplication","name":"Skyfall Flight Simulator","url":"https://www.yashvarma.in/fs","image":"https://www.yashvarma.in/images/playground/skyfall-og.jpg","description":"A real-world flight simulator in the browser: satellite imagery on real elevation data, OpenStreetMap buildings and forests, real runways with ILS, and a 6-DOF flight model for ten aircraft.","applicationCategory":"GameApplication","applicationSubCategory":"Flight simulator","operatingSystem":"All modern browsers (WebGL)","browserRequirements":"Requires WebGL and an internet connection","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","@id":"https://yashvarma.in/#person","name":"Yash Varma","url":"https://www.yashvarma.in"}}
+{"@context":"https://schema.org","@type":["VideoGame","WebApplication"],"name":"Skyfall","alternateName":"Skyfall Flight Simulator","url":"%SITE_URL%/","image":"%SITE_URL%/brand/og.jpg","description":"A real-world flight simulator in the browser: satellite imagery on real elevation data, OpenStreetMap buildings and forests, real runways with ILS, and a 6-DOF flight model for ten aircraft.","genre":"Flight simulator","gamePlatform":"Web browser","playMode":"SinglePlayer","applicationCategory":"GameApplication","operatingSystem":"All modern browsers (WebGL)","browserRequirements":"Requires WebGL and an internet connection","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","@id":"https://yashvarma.in/#person","name":"Yash Varma","url":"https://www.yashvarma.in"}}
 </script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=B612:wght@400;700&family=B612+Mono&family=Saira+Semi+Condensed:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="preload" href="/brand/fonts/b612-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/brand/keyart.webp" as="image" type="image/webp">
 <style>
+@font-face{font-family:'B612';font-weight:400;font-display:swap;src:url(/brand/fonts/b612-400.woff2) format('woff2')}
+@font-face{font-family:'B612';font-weight:700;font-display:swap;src:url(/brand/fonts/b612-700.woff2) format('woff2')}
+@font-face{font-family:'B612 Mono';font-weight:400;font-display:swap;src:url(/brand/fonts/b612mono-400.woff2) format('woff2')}
+@font-face{font-family:'Saira Semi Condensed';font-weight:500;font-display:swap;src:url(/brand/fonts/saira-500-ext.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Saira Semi Condensed';font-weight:500;font-display:swap;src:url(/brand/fonts/saira-500.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Saira Semi Condensed';font-weight:600;font-display:swap;src:url(/brand/fonts/saira-600-ext.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Saira Semi Condensed';font-weight:600;font-display:swap;src:url(/brand/fonts/saira-600.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Saira Semi Condensed';font-weight:700;font-display:swap;src:url(/brand/fonts/saira-700-ext.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Saira Semi Condensed';font-weight:700;font-display:swap;src:url(/brand/fonts/saira-700.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
 :root{
   --graphite:#1b1f23; --graphite-2:#252a2f; --graphite-3:#30363c; --line:#3b4249; --ink:#ece6da; --muted:#a8a295; --dim:#716b62;
   --amber:#ffb547; --amber-2:#ffc76d; --cyan:#8fe6ff; --green:#86f7a4; --red:#ff5c4d; --magenta:#ff7ad9;
@@ -48,23 +60,29 @@ h1,h2,h3,h4{font-family:var(--display);font-weight:600;margin:0;letter-spacing:.
 kbd{font-family:var(--mono);font-size:.82em;padding:1px 6px;border:1px solid var(--line);border-bottom-width:2px;background:var(--graphite-2);color:var(--ink);border-radius:3px;margin:0 1px}
 .screen{position:fixed;inset:0;z-index:5}
 /* ---------- loading ---------- */
-#loading{display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding:0 9vw;background:radial-gradient(120% 90% at 70% 30%,#24303a 0%,#11151a 60%,#0a0c0e 100%);transition:opacity .8s;z-index:20}
+#loading{display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding:0 9vw;transition:opacity .8s;z-index:20;
+  background:linear-gradient(90deg,rgba(13,17,22,.94) 0%,rgba(13,17,22,.8) 34%,rgba(13,17,22,.18) 68%,rgba(13,17,22,.1) 100%),linear-gradient(0deg,rgba(13,17,22,.75) 0%,rgba(13,17,22,0) 34%),url(/brand/keyart.webp) 72% 50%/cover no-repeat,#11151a}
 #loading.gone{opacity:0;pointer-events:none}
-.mark{font-family:var(--display);font-weight:700;font-size:clamp(46px,7.2vw,104px);letter-spacing:.16em;line-height:.9;margin:0;color:var(--ink)}
-.mark small{display:block;font-size:.26em;letter-spacing:.42em;color:var(--muted);font-weight:500;margin-bottom:.6em}
-.horizon{height:2px;width:min(520px,70vw);background:linear-gradient(90deg,var(--amber),rgba(255,181,71,0));margin:22px 0 16px;transform-origin:left;animation:sweep 1.6s cubic-bezier(.2,.7,.2,1) both .2s}
-@keyframes sweep{from{transform:scaleX(0);opacity:0}to{transform:scaleX(1);opacity:1}}
-.tagline{color:var(--muted);margin:0;font-size:15px}
-#ldBar{width:min(420px,70vw);height:3px;background:var(--graphite-3);margin-top:44px;overflow:hidden}
-#ldBar i{display:block;height:100%;width:0;background:var(--amber);transition:width .25s}
-#ldText{margin-top:12px;color:var(--muted);font-size:13px;font-family:var(--mono)}
-#ldNote{margin-top:28px;color:var(--dim);font-size:12.5px;max-width:540px}
+/* the logo: the disc is an artificial horizon, and the aircraft is the horizon line. Sized by font-size (= cap height) */
+.mark{display:flex;align-items:center;gap:.42em;margin:0;line-height:1;font-size:clamp(34px,5vw,70px);color:var(--ink)}
+.mark .sf-m{height:1.72em;width:1.72em;flex:none}.mark .sf-w{height:1em;width:5.919em;flex:none;fill:currentColor}
+#loading .sf-m{animation:settle 2.2s cubic-bezier(.3,.7,.2,1) both,sway 7s ease-in-out 2.2s infinite}
+@keyframes settle{0%{transform:rotate(74deg)}55%{transform:rotate(-9deg)}80%{transform:rotate(3deg)}100%{transform:rotate(0)}}
+@keyframes sway{0%,100%{transform:rotate(0)}30%{transform:rotate(4deg)}70%{transform:rotate(-4deg)}}
+.tagline{color:var(--muted);margin:14px 0 0;font-size:15px}
+#loading .tagline{color:var(--ink);font-family:var(--display);font-weight:500;font-size:clamp(19px,2vw,27px);margin-top:26px}
+/* the progress bar is a flight path with the aircraft at its head */
+#ldBar{width:min(420px,70vw);height:2px;background:rgba(236,230,218,.22);margin-top:46px}
+#ldBar i{position:relative;display:block;height:100%;width:0;background:var(--amber);transition:width .25s}
+#ldBar i::after{content:'';position:absolute;right:-13px;top:50%;width:20px;height:14px;margin-top:-7px;background:var(--amber);clip-path:polygon(100% 50%,0 0,22% 50%,0 100%)}
+#ldText{margin-top:16px;color:var(--ink);font-size:13px;font-family:var(--mono)}
+#ldNote{margin-top:10px;min-height:3em;color:var(--muted);font-size:12.5px;max-width:460px}
+#ldCredit{position:absolute;right:14px;bottom:10px;font-size:10.5px;color:rgba(236,230,218,.62);text-shadow:0 0 3px #000}
 /* ---------- hangar ---------- */
 #hangar{pointer-events:none}
 #hangar > *{pointer-events:auto}
 .panel{position:absolute;left:0;top:0;bottom:0;width:min(470px,100vw);padding:38px 32px 24px;overflow-y:auto;background:linear-gradient(90deg,rgba(15,18,21,.95) 0%,rgba(15,18,21,.9) 80%,rgba(15,18,21,0) 100%);scrollbar-width:thin;scrollbar-color:var(--line) transparent}
-.panel .mark{font-size:clamp(40px,4.4vw,60px)}
-.panel .horizon{margin:14px 0 10px;width:300px}
+.panel .mark{font-size:38px}
 .primary{display:flex;align-items:center;justify-content:space-between;width:100%;margin-top:24px;padding:15px 18px;border:0;background:var(--amber);color:#1b1610;font-family:var(--display);font-weight:700;font-size:22px;letter-spacing:.06em;text-align:left;transition:transform .12s,background .12s}
 .primary:hover{background:var(--amber-2)}.primary:active{transform:translateY(1px)}
 .primary span{font-size:13px;font-family:var(--ui);font-weight:700;letter-spacing:0;opacity:.75}
@@ -100,7 +118,18 @@ input[type=checkbox]{width:18px;height:18px;accent-color:var(--amber)}
 .specs{display:grid;grid-template-columns:repeat(4,1fr);gap:4px 10px;font-size:11.5px;color:var(--dim)}
 .specs div b{display:block;color:var(--ink);font-family:var(--mono);font-weight:400;font-size:12.5px}
 .fine{color:var(--dim);font-size:12.5px;margin:12px 0 0}
-.keystrip{position:absolute;right:var(--pad);bottom:16px;color:var(--muted);font-size:12.5px;text-align:right;line-height:2;text-shadow:0 1px 3px #000}
+.keystrip{position:absolute;right:var(--pad);bottom:18px;display:flex;align-items:center;color:var(--ink);font-size:13px;text-shadow:0 1px 3px #000}.keystrip kbd{text-shadow:none;margin-right:3px}.keystrip i{width:16px}
+.padsel{outline:3px solid var(--ink)!important;outline-offset:3px}
+body[data-dev=pad] #mapLayer::after{content:'';position:absolute;left:50%;top:50%;width:26px;height:26px;margin:-13px 0 0 -13px;border:2px solid var(--amber);border-radius:50%;pointer-events:none}
+.seg{display:flex;border:1px solid var(--line);margin-bottom:16px}.seg button{flex:1;background:none;border:0;padding:10px;color:var(--muted);font-family:var(--display);font-weight:600;font-size:16px}.seg button.on{background:var(--graphite-3);color:var(--ink)}
+.how{list-style:none;margin:0 0 14px;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:18px;font-size:13.5px;color:var(--muted)}.how b{display:block;color:var(--amber);font-family:var(--display);font-size:18px}
+.ctl-grid.big div{align-items:center;padding:8px 0;font-size:15px}.ctl-grid.big div span:first-child{color:var(--ink)}.ctl-grid.big kbd{font-size:13px;padding:3px 9px;white-space:nowrap}
+#controlsModal .fine{margin:12px 0 14px;color:var(--muted)}#ctlMore{margin-top:16px;border-top:1px solid var(--line);padding-top:12px}#ctlMore summary{cursor:pointer;color:var(--muted);font-size:14px}
+#coach{position:absolute;left:50%;top:70px;z-index:2;transform:translateX(-50%);display:flex;align-items:center;gap:18px;width:max-content;max-width:min(680px,92vw);background:rgba(13,15,17,.9);border-bottom:3px solid var(--amber);padding:14px 18px;pointer-events:auto}
+#coach.in{animation:fadein .35s}#coachK{display:flex;gap:5px}#coachK kbd{font-size:17px;padding:6px 13px;white-space:nowrap}
+.co-t b{display:block;font-family:var(--display);font-size:21px;font-weight:600;line-height:1.2}.co-t span{color:var(--muted);font-size:13.5px}
+.co-r{display:flex;flex-direction:column;align-items:flex-end;gap:4px;padding-left:16px;border-left:1px solid var(--line);font:12px var(--mono);color:var(--muted)}.co-r button{background:none;border:0;padding:2px 0;font-size:12px;color:var(--muted);text-decoration:underline;white-space:nowrap}.co-r button:hover{color:var(--ink)}
+body.paused #coach{display:none}#coach:not(.hidden) ~ #toast,#flightui:has(#coach:not(.hidden)) #toast{top:172px}
 #hangarInfo{position:absolute;right:var(--pad);top:66px;text-align:right;text-shadow:0 1px 4px rgba(0,0,0,.9)}
 #hangarInfo h2{font-size:30px;letter-spacing:.04em}#hangarInfo p{margin:2px 0;color:var(--ink);font-size:13.5px}
 #hangarInfo .wx{font-family:var(--mono);font-size:12px;color:var(--muted);margin-top:6px}
@@ -143,7 +172,7 @@ body[data-screen=hangar] #attrib{bottom:auto;top:auto}
 /* ---------- menus ---------- */
 #pause{display:flex;align-items:center;justify-content:center;background:rgba(9,11,13,.6);backdrop-filter:blur(3px)}
 .menu{display:flex;flex-direction:column;gap:6px;min-width:280px}
-.menu h2{font-size:34px;margin-bottom:10px;letter-spacing:.06em}
+.menu h2{font-size:34px;margin-bottom:10px;letter-spacing:.02em;display:flex;align-items:center;gap:12px}.menu h2 .sf-m{width:38px;height:38px}
 .menu button{background:rgba(27,31,35,.92);border:1px solid var(--line);padding:11px 16px;text-align:left;font-size:15px}
 .menu button:hover{border-color:var(--amber)}.menu button.main{background:var(--amber);color:#1b1610;border-color:var(--amber);font-family:var(--display);font-weight:700;font-size:18px}
 .ibtn{width:38px;height:38px;display:grid;place-items:center;background:rgba(13,15,17,.74);border:1px solid #2b3237;color:#d3d0c8;padding:0;transition:border-color .15s,color .15s,background .15s}
@@ -189,7 +218,7 @@ body.hud-off #miniWrap{display:none}
 #mapInfo{position:absolute;right:var(--pad);top:14px;background:rgba(13,15,17,.88);padding:10px 14px;font-family:var(--mono);font-size:12px;line-height:1.7;min-width:220px}
 #errBar{position:fixed;left:50%;bottom:30px;transform:translateX(-50%);z-index:40;background:#3a1714;border:1px solid var(--red);padding:8px 14px;font-size:13px;max-width:90vw}
 #fatal{position:fixed;inset:0;z-index:50;display:flex;align-items:center;justify-content:center;background:#0d0f11;padding:30px}
-#fatal div{max-width:620px}#fatal h2{font-size:30px;margin-bottom:10px}#fatal p{color:var(--muted)}
+#fatal div{max-width:620px}#fatal .sf-m{width:56px;height:56px;margin-bottom:18px}#fatal h2{font-size:30px;margin-bottom:10px}#fatal p{color:var(--muted)}
 #fatal code{background:var(--graphite-2);padding:1px 5px}
 /* ---------- touch ---------- */
 #touch{position:fixed;inset:0;z-index:4;pointer-events:none}
@@ -210,7 +239,11 @@ body.hud-off #miniWrap{display:none}
   #apPanel{top:auto;bottom:212px;transform:translateX(-50%) scale(.82)}
   #attrib{font-size:8.5px;max-width:52vw;line-height:1.25}
   #report{top:auto;bottom:220px}
+  .how{grid-template-columns:1fr;gap:8px}
+  #coach{gap:10px;padding:9px 11px;top:96px;bottom:auto}#coachK kbd{font-size:13px;padding:4px 8px}.co-t b{font-size:16px}.co-r{padding-left:9px}
 }
+body.tctl #coach{top:calc(92px + env(safe-area-inset-top));bottom:auto}
+@media (orientation:portrait){body.tctl #coach{top:46%}}
 @media (orientation:portrait) and (max-width:760px){ body[data-screen=flight] #rotateHint{display:block} }
 /* ---------- phones and tablets ----------
    body.tdev: a touch device (no keyboard hints). body.tctl: the on-screen flight controls are showing; the flight UI is
@@ -219,6 +252,7 @@ button,.t-btn,select,input{touch-action:manipulation}
 #dataSlot{position:absolute;display:none;pointer-events:none;aspect-ratio:300/136}
 #attrib .short{display:none}
 body.tdev .keystrip,body.tdev #flyKey{display:none}
+@media (min-width:1101px) and (min-height:521px){ body[data-screen=hangar]:not(.tdev) #hangarTools{top:38px} body[data-screen=hangar]:not(.tdev) #hangarInfo{top:90px} }
 @media (max-width:1100px),(max-height:520px){ #attrib .full{display:none} #attrib .short{display:inline} }
 body.tctl #attrib .full{display:none}body.tctl #attrib .short{display:inline}
 body.tdev[data-screen=hangar] #attrib{top:auto;bottom:3px}
@@ -226,18 +260,18 @@ body.tdev[data-screen=hangar] #attrib{top:auto;bottom:3px}
 /* setup screen on a phone held upright: the hangar on top, the settings as a sheet below, Fly always in reach */
 @media (orientation:portrait) and (max-width:760px){
   .panel{top:42vh;top:42dvh;bottom:0;width:100vw;padding:12px 16px calc(92px + env(safe-area-inset-bottom));background:rgba(15,18,21,.97);border-top:1px solid var(--line);box-shadow:0 -12px 32px rgba(0,0,0,.5)}
-  .panel .mark,.panel .horizon,.panel .tagline{display:none}
+  .panel .mark,.panel .tagline{display:none}
   .tabs{top:-12px;margin-top:6px}
   #btnFly{position:fixed;left:16px;right:16px;bottom:calc(14px + env(safe-area-inset-bottom));width:auto;margin:0;z-index:6;box-shadow:0 8px 24px rgba(0,0,0,.55)}
   .sub{margin-top:2px}
-  #hangarInfo{display:block;left:16px;right:auto;top:12px;text-align:left;max-width:calc(100vw - 150px)}
+  #hangarTools .fs-t{display:none}#hangarInfo{display:block;left:16px;right:auto;top:12px;text-align:left;max-width:calc(100vw - 190px)}
   #hangarInfo h2{font-size:22px}#hangarInfo p{font-size:12px}#hangarInfo > :nth-child(n+3){display:none}
   body[data-screen=hangar] #attrib,body.tdev[data-screen=hangar] #attrib{top:auto;bottom:calc(58vh + 4px);bottom:calc(58dvh + 4px);right:8px;max-width:70vw}
 }
 /* short screens (phones on their side): a narrower, denser panel */
 @media (max-height:520px){
   .panel{width:min(400px,52vw);padding:12px 18px calc(84px + env(safe-area-inset-bottom))}
-  .panel .mark,.panel .horizon,.panel .tagline{display:none}
+  .panel .mark,.panel .tagline{display:none}
   .tabs{top:-12px;margin-top:4px}.tab h4{margin-top:12px}
   #btnFly{position:fixed;left:max(16px,env(safe-area-inset-left));bottom:calc(12px + env(safe-area-inset-bottom));width:calc(min(400px,52vw) - 36px);margin:0;padding:11px 16px;font-size:19px;z-index:6;box-shadow:0 8px 24px rgba(0,0,0,.55)}
   #hangarInfo{display:block;top:60px}#hangarInfo h2{font-size:21px}#hangarInfo p{font-size:12px}#hangarInfo > :nth-child(n+3){display:none}
@@ -286,27 +320,30 @@ body.tctl #attrib{left:50%;right:auto;transform:translateX(-50%);bottom:1px;max-
 #rotateHint{animation:hintout .6s ease 6s forwards;top:36%}
 @keyframes hintout{to{opacity:0;visibility:hidden}}
 body.paused #rotateHint{display:none!important}
-@media (prefers-reduced-motion:reduce){.horizon{animation:none}#toast{transition:none}}
+@media (prefers-reduced-motion:reduce){#loading .sf-m{animation:none}#toast{transition:none}}
 </style>
 </head>
 <body data-screen="loading">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <g id="sf-mark"><path fill="#ece6da" d="M7.17 66.77A46 46 0 0 1 92.02 31.29L27.76 41.84L42.39 51.09Z"/><path fill="#ffb547" d="M8.87 70.61A46 46 0 0 0 92.02 31.29L41.18 71.99L44.09 54.93Z"/></g>
+  <path id="sf-word" d="M17 687V565Q141 575 193 575Q234 575 257 571Q280 567 290 557Q299 548 301.5 535Q304 522 304 498Q304 466 300 452.5Q296 439 283.5 433Q271 427 241 422L130 406Q54 395 27 347Q0 299 0 209Q0 122 29 76Q58 30 108 15Q158 0 235 0Q330 0 430 20V140Q340 129 270 129Q196 129 175 143Q163 150 160 162.5Q157 175 157 201Q157 230 160 242Q163 254 173.5 259.5Q184 265 210 269L329 286Q369 292 395.5 306Q422 320 439 354Q460 398 460 480Q460 576 433 625Q406 674 359.5 689Q313 704 238 704Q113 704 17 687ZM1014 696 860 412H818V696H663V8H818V281H860L1017 8H1184L984 336L1186 696H1014ZM1462 696V459L1264 8H1424L1539 301H1547L1659 8H1815L1618 459V696H1462ZM1981 696V8H2377V137H2136V302H2348V432H2136V696H1981ZM2644 8H2862L3045 696L2753 500L2460 696L2644 8ZM3218 696V8H3373V562H3601V696H3218ZM3784 696V8H3939V562H4167V696H3784Z"/>
+</defs></svg>
 <canvas id="gl" tabindex="0" aria-label="3D flight view"></canvas>
 <canvas id="hud"></canvas>
 
 <div id="loading" class="screen">
-  <h1 class="mark"><small>Real-world flight simulator</small>SKYFALL</h1>
-  <div class="horizon"></div>
-  <p class="tagline">The whole planet, at full scale. Satellite imagery, real terrain, real runways.</p>
+  <h1 class="mark"><svg class="sf-m" viewBox="0 0 100 100" aria-hidden="true"><use href="#sf-mark"/></svg><svg class="sf-w" viewBox="0 0 4167 704" role="img" aria-label="Skyfall"><use href="#sf-word"/></svg></h1>
+  <p class="tagline">The whole planet, at full scale.</p>
   <div id="ldBar"><i></i></div>
   <div id="ldText">Loading the 3D engine</div>
   <div id="ldNote">Needs WebGL and an internet connection: imagery, elevation, buildings and maps stream live from public map services as you fly.</div>
+  <div id="ldCredit">Captured in the simulator. Imagery © Esri, Maxar</div>
 </div>
 
 <div id="hangar" class="screen hidden">
-  <div id="hangarTools"><button class="ibtn" data-fs title="Full screen (O)"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="fs-in" d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/><path class="fs-out" d="M9 4v5H4M15 4v5h5M9 20v-5H4M15 20v-5h5"/></svg><span class="fs-t">Full screen</span></button></div>
+  <div id="hangarTools"><button class="ibtn" id="btnHow">How to fly</button><button class="ibtn" data-fs title="Full screen (O)"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="fs-in" d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/><path class="fs-out" d="M9 4v5H4M15 4v5h5M9 20v-5H4M15 20v-5h5"/></svg><span class="fs-t">Full screen</span></button></div>
   <aside class="panel">
-    <div class="mark" aria-hidden="true">SKYFALL</div>
-    <div class="horizon"></div>
+    <div class="mark" aria-hidden="true"><svg class="sf-m" viewBox="0 0 100 100" aria-hidden="true"><use href="#sf-mark"/></svg><svg class="sf-w" viewBox="0 0 4167 704" role="img" aria-label="Skyfall"><use href="#sf-word"/></svg></div>
     <p class="tagline">Pick a place on Earth, an aircraft and the sky.</p>
     <button id="btnFly" class="primary">Fly <span id="flyKey">Enter</span></button>
     <p class="sub" id="flySub"></p>
@@ -347,7 +384,7 @@ body.paused #rotateHint{display:none!important}
     <section class="tab hidden" id="tab-settings"><div id="setBox"></div></section>
   </aside>
   <div id="hangarInfo"></div>
-  <div class="keystrip"><kbd>W</kbd><kbd>S</kbd> pitch · <kbd>A</kbd><kbd>D</kbd> roll · <kbd>Q</kbd><kbd>E</kbd> rudder · <kbd>Shift</kbd>/<kbd>Ctrl</kbd> throttle<br><kbd>G</kbd> gear · <kbd>F</kbd>/<kbd>V</kbd> flaps · <kbd>C</kbd> camera · <kbd>M</kbd> map · <kbd>I</kbd> ILS approach · <kbd>H</kbd> controls · <kbd>Esc</kbd> menu</div>
+  <div class="keystrip" id="keyHints"></div>
 </div>
 
 <div id="flightui" class="hidden">
@@ -356,6 +393,7 @@ body.paused #rotateHint{display:none!important}
   <div id="miniWrap" class="hidden"><canvas id="miniMap" aria-label="Minimap: click to change range, double-click for the full map"></canvas><div id="mmBar"><button id="mmOut" title="Zoom out">−</button><span id="mmRange">10 NM</span><button id="mmIn" title="Zoom in">+</button><span id="mmHdg">000°</span><button id="mmMode" title="Heading up (click for north up)">HDG</button></div></div>
   <div id="apPanel" class="hidden"><div id="apAP">AP<small>off</small></div><div id="apSPD">A/THR<small>---</small></div><div id="apHDG">HDG<small>---</small></div><div id="apALT">ALT<small>-----</small></div></div>
   <div id="toast" role="status"></div>
+  <div id="coach" class="hidden" role="status"><div id="coachK"></div><div class="co-t"><b id="coachT"></b><span id="coachS"></span></div><div class="co-r"><span id="coachN"></span><button id="coachSkip" type="button">Skip tips</button></div></div>
   <div id="dataSlot"></div>
   <div id="mission" class="hidden" aria-live="polite"></div>
   <button id="gops" class="hidden" type="button"><span id="gopsT"></span><kbd>Enter</kbd></button>
@@ -376,7 +414,7 @@ body.paused #rotateHint{display:none!important}
 
 <div id="pause" class="screen hidden">
   <div class="menu">
-    <h2>Paused</h2>
+    <h2><svg class="sf-m" viewBox="0 0 100 100" aria-hidden="true"><use href="#sf-mark"/></svg>Paused</h2>
     <button class="main" id="pResume">Resume</button>
     <button id="pRestart">Restart from the start point</button>
     <button id="pSetup">Aircraft, sky &amp; weather</button>
@@ -388,8 +426,13 @@ body.paused #rotateHint{display:none!important}
   </div>
 </div>
 
-<div id="controlsModal" class="modal hidden"><div class="modal-box"><header><h2>Controls</h2><button class="secondary" data-close="controlsModal">Done</button></header><div class="ctl-grid" id="ctlList"></div>
-  <p class="fine">Keyboard keys ramp the controls smoothly: tap for small corrections, hold for full deflection. With stability assist on, propeller aircraft trim themselves when you let go of the stick, so they hold the climb or descent you set. A gamepad works as soon as you press a button. In full screen, Esc closes the map or opens the menu; hold Esc to leave full screen.</p></div></div>
+<div id="controlsModal" class="modal hidden"><div class="modal-box"><header><h2>How to fly</h2><button class="secondary" data-close="controlsModal">Done</button></header>
+  <div class="seg" id="ctlDev" role="group" aria-label="Show controls for"><button data-d="keys">Keyboard</button><button data-d="pad">Controller</button><button data-d="touch">Touch</button></div>
+  <ol class="how"><li><b>Take off</b>Full power, then pull the nose up when you are fast enough.</li><li><b>Turn</b>Tilt the wings the way you want to go.</li><li><b>Land</b>Less power, wheels down, aim for the start of the runway.</li></ol>
+  <div class="ctl-grid big" id="ctlBasics"></div>
+  <p class="fine" id="ctlNote"></p>
+  <button class="btn-amber" id="btnTeach">Teach me while I fly</button>
+  <details id="ctlMore"><summary>All controls</summary><div class="ctl-grid" id="ctlList"></div></details></div></div>
 <div id="settingsModal" class="modal hidden"><div class="modal-box"><header><h2>Settings</h2><button class="secondary" data-close="settingsModal">Done</button></header><div id="setBox2"></div></div></div>
 <div id="setupModal" class="modal hidden"><div class="modal-box"><header><h2>Flight setup</h2><button class="secondary" data-close="setupModal">Done</button></header>
   <nav class="tabs" id="smTabs" aria-label="Flight setup sections"><button data-st="ac" class="on">Aircraft</button><button data-st="sky">Sky &amp; weather</button><button data-st="set">Settings</button></nav>
@@ -404,7 +447,7 @@ body.paused #rotateHint{display:none!important}
 <div id="attrib"><span class="full">Imagery © Esri, Maxar, Earthstar Geographics · Elevation: Mapzen Terrain Tiles (AWS Open Data) · Buildings © OpenStreetMap contributors · OpenFreeMap · Street map © Esri · Night lights: NASA Black Marble · Airports: OurAirports · Live traffic: adsb.fi, adsb.lol (ODbL) · Weather: NOAA aviationweather.gov, Open-Meteo</span><span class="short">© Esri, Maxar · Mapzen · OpenStreetMap · NASA · OurAirports · adsb.fi, adsb.lol · NOAA, Open-Meteo</span></div>
 <div id="errBar" class="hidden"></div>
 <div id="confirmModal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="cfTitle"><div class="modal-box confirm"><h2 id="cfTitle"></h2><div id="cfBody"></div><div class="cf-btns"><button id="cfCancel" class="secondary">Cancel</button><button id="cfAlt" class="secondary hidden"></button><button id="cfOk" class="btn-amber">OK</button></div></div></div>
-<div id="fatal" class="hidden"><div><h2 id="fatalTitle">Can't start the simulator</h2><p id="fatalMsg"></p></div></div>
+<div id="fatal" class="hidden"><div><svg class="sf-m" viewBox="0 0 100 100" aria-hidden="true"><use href="#sf-mark"/></svg><h2 id="fatalTitle">Can't start the simulator</h2><p id="fatalMsg"></p></div></div>
 <script>
 function startSkyfall() {
 "use strict";
@@ -4013,17 +4056,19 @@ const ModelKit = {
   panel(A, B, f0, f1, cg, opt = {}) {
     const t = opt.t || 0.12, m = opt.m || 0, p = opt.p || 0.4, n = opt.n || 14;
     const ct = this.contour(f0, f1, t, m, p, n), L = ct.length, pos = [], uv = [], idx = [], v = {};
-    const secs = [A, B], tA = A.t || t, tB = B.t || t;
-    for (let s = 0; s < 2; s++) {
-      const sec = secs[s], ts = (s ? tB : tA) / t;
-      for (let k = 0; k < L; k++) { this.place(sec, ct[k][0], ct[k][1] * ts, cg, v); pos.push(v.x, v.y, v.z); uv.push(ct[k][0], s); }
+    // opt.span: strips along the span. One is enough for the shape; artwork on a tapered panel needs more, or each pair
+    // of triangles shears it differently and its edges come out scalloped
+    const N = opt.span || 1, tA = A.t || t, tB = B.t || t, secs = [];
+    for (let s = 0; s <= N; s++) { const q = s / N, m = (a, b) => (a || 0) + ((b || 0) - (a || 0)) * q; secs.push(s === 0 ? A : s === N ? B : Object.assign({}, A, { y: m(A.y, B.y), d: m(A.d, B.d), c: m(A.c, B.c), z: m(A.z, B.z), tw: m(A.tw, B.tw), x: m(A.x, B.x) })); }
+    for (let s = 0; s <= N; s++) {
+      const ts = (tA + (tB - tA) * s / N) / t;
+      for (let k = 0; k < L; k++) { this.place(secs[s], ct[k][0], ct[k][1] * ts, cg, v); pos.push(v.x, v.y, v.z); uv.push(ct[k][0], s / N); }
     }
-    for (let k = 0; k < L - 1; k++) { const a = k, b = k + 1, c = k + L, d = k + 1 + L; idx.push(a, b, c, b, d, c); }
-    { const a = L - 1, b = 0, c = 2 * L - 1, d = L; idx.push(a, b, c, b, d, c); }
+    for (let s = 0; s < N; s++) for (let k = 0; k < L; k++) { const a = s * L + k, b = s * L + (k + 1) % L, c = a + L, d = b + L; idx.push(a, b, c, b, d, c); }
     // end caps (fan around the chord midpoint)
     for (const s of opt.caps || []) {
-      const sec = secs[s], base = pos.length / 3; this.place(sec, (f0 + f1) / 2, 0, cg, v); pos.push(v.x, v.y, v.z); uv.push(0.5, s);
-      for (let k = 0; k < L; k++) { const a = s * L + k, b = s * L + (k + 1) % L; if (s) idx.push(base, a, b); else idx.push(base, b, a); }
+      const ring = s * N * L, base = pos.length / 3; this.place(s ? B : A, (f0 + f1) / 2, 0, cg, v); pos.push(v.x, v.y, v.z); uv.push(0.5, s);
+      for (let k = 0; k < L; k++) { const a = ring + k, b = ring + (k + 1) % L; if (s) idx.push(base, a, b); else idx.push(base, b, a); }
     }
     const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3)); g.setAttribute('uv', new THREE.Float32BufferAttribute(uv, 2)); g.setIndex(idx);
     g.computeVertexNormals();
@@ -4143,6 +4188,32 @@ function canvasTex(w, h, draw, opts = {}) {
   if (opts.repeat) { t.wrapS = t.wrapT = THREE.RepeatWrapping; t.repeat.set(opts.repeat[0], opts.repeat[1]); }
   return t;
 }
+// The Skyfall identity on in-game surfaces, from the same outlines as the page's logo (#sf-mark, #sf-word).
+const Brand = {
+  navy: '#16233f', amber: '#ffb547', white: '#f4f4f2',
+  path(id, k = 0) { const e = document.getElementById(id); return (e.tagName === 'path' ? e : e.children[k]).getAttribute('d'); },
+  // the wordmark centred on 0,0; size = font size it replaces (cap height 0.688 of it)
+  word(c, size) { const k = size / 1000; c.save(); c.scale(k, k); c.translate(-WORD_W / 2, -352); c.fill(this._w || (this._w = new Path2D(this.path('sf-word')))); c.restore(); },
+  mark(c, x, y, r, top, bot) {
+    c.save(); c.translate(x, y); c.scale(r / 46, r / 46); c.translate(-50, -50);
+    c.fillStyle = top; c.fill(new Path2D(this.path('sf-mark', 0))); c.fillStyle = bot; c.fill(new Path2D(this.path('sf-mark', 1))); c.restore();
+  },
+  // Fin artwork. A fin texture runs leading → trailing edge in x and root → tip in y, stretched over a swept, tapered
+  // panel (A root section, B tip section); the emblem is drawn through the inverse of that, so it is a true circle on the
+  // aircraft with its nose pointing forward on both sides.
+  fin(c, w, h, A, B, o = {}) {
+    const H = B.y - A.y, dx = B.d - A.d, cy = o.y || 0.42, cm = A.c + (B.c - A.c) * cy, r = (o.r || 0.33) * cm, X0 = dx * cy + cm * (o.x || 0.5), Y0 = H * cy;
+    const at = (mx, my) => { const X = X0 - mx * r, Y = Y0 + my * r, v = Y / H, ch = A.c + (B.c - A.c) * v; return [(X - dx * v) / ch * w, v * h]; };
+    const ns = 'http://www.w3.org/2000/svg';
+    [o.top || this.white, o.bot || this.amber].forEach((col, k) => {
+      const p = document.createElementNS(ns, 'path'); p.setAttribute('d', this.path('sf-mark', k));
+      const L = p.getTotalLength(), n = 480; c.fillStyle = col; c.beginPath();
+      for (let i = 0; i < n; i++) { const q = p.getPointAtLength(L * i / n), t = at((q.x - 50) / 46, (50 - q.y) / 46); if (i) c.lineTo(t[0], t[1]); else c.moveTo(t[0], t[1]); }
+      c.closePath(); c.fill();
+    });
+  }
+};
+const WORD_W = 4167;
 function glowTexture() {
   if (glowTexture.t) return glowTexture.t;
   glowTexture.t = canvasTex(64, 64, ctx => { const g = ctx.createRadialGradient(32, 32, 0, 32, 32, 32); g.addColorStop(0, 'rgba(255,255,255,1)'); g.addColorStop(0.2, 'rgba(255,255,255,0.6)'); g.addColorStop(1, 'rgba(255,255,255,0)'); ctx.fillStyle = g; ctx.fillRect(0, 0, 64, 64); }, { linear: true, aniso: 1 });
@@ -4152,7 +4223,8 @@ function glowTexture() {
 function bodyCanvas(W, H, draw) { return canvasTex(W, H, draw, { flipY: false, aniso: 16 }); }
 function sideText(ctx, text, x, y, size, side, color, font) {
   ctx.save(); ctx.translate(x, y); if (side > 0) ctx.scale(-1, 1); else ctx.scale(1, -1);
-  ctx.fillStyle = color; ctx.font = font || `700 ${size}px "Saira Semi Condensed", Arial, sans-serif`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(text, 0, 0); ctx.restore();
+  ctx.fillStyle = color; if (text === 'SKYFALL') { Brand.word(ctx, size); ctx.restore(); return; }
+  ctx.font = font || `700 ${size}px "Saira Semi Condensed", Arial, sans-serif`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(text, 0, 0); ctx.restore();
 }
 function panelBump(W, H, lines, seed = 3) {
   return canvasTex(W, H, (ctx, w, h) => {
@@ -4402,16 +4474,18 @@ class AircraftVisual {
     this.add(new THREE.Mesh(hsR, tailM)); this.add(new THREE.Mesh(K.mirror(hsR), tailM));
     this.parts.elev = [surf(HS0, HS1, 0.7, 1, tailM, { t: 0.1 }), surf(HS0, HS1, 0.7, -1, tailM, { t: 0.1 })];
     // vertical tail with livery and rudder
-    const finTex = canvasTex(512, 512, (c, w, h) => {
+    const VF0 = { vert: true, y: 1.55, d: 29.1, c: 6.3, t: 0.11 }, VF1 = { vert: true, y: 7.75, d: 29.1 + 6.2 * Math.tan(40 * DEG), c: 2.1, t: 0.1 };
+    const finTex = canvasTex(1024, 1024, (c, w, h) => {
+      if (LV.name === 'SKYFALL') { c.fillStyle = LV.c1; c.fillRect(0, 0, w, h); Brand.fin(c, w, h, VF0, VF1); return; }
+      c.scale(w / 512, h / 512); w = h = 512;
       c.fillStyle = LV.c1; c.fillRect(0, 0, w, h);
       c.fillStyle = LV.c2; c.beginPath(); c.moveTo(0, h * 0.82); c.bezierCurveTo(w * 0.35, h * 0.62, w * 0.7, h * 0.32, w, h * 0.05); c.lineTo(w, h * 0.16); c.bezierCurveTo(w * 0.7, h * 0.42, w * 0.35, h * 0.7, 0, h * 0.9); c.closePath(); c.fill();
       c.strokeStyle = '#f4f4f2'; c.lineWidth = 16; c.beginPath(); c.arc(w * 0.5, h * 0.48, w * 0.17, 0, Math.PI * 2); c.stroke();
       c.fillStyle = '#f4f4f2'; c.beginPath(); c.moveTo(w * 0.36, h * 0.56); c.lineTo(w * 0.68, h * 0.36); c.lineTo(w * 0.46, h * 0.46); c.closePath(); c.fill();
     }, { flipY: false });
     const fM = new THREE.MeshPhysicalMaterial({ map: finTex, roughness: 0.32, clearcoat: 0.7 });
-    const VF0 = { vert: true, y: 1.55, d: 29.1, c: 6.3, t: 0.11 }, VF1 = { vert: true, y: 7.75, d: 29.1 + 6.2 * Math.tan(40 * DEG), c: 2.1, t: 0.1 };
-    this.add(new THREE.Mesh(K.panel(VF0, VF1, 0, 0.7, cg, { t: 0.11, caps: [1] }), fM));
-    { const g = K.panel(VF0, VF1, 0.7, 1, cg, { t: 0.11, caps: [0, 1] }); this.parts.rudder = K.hinged(g, K.place(VF0, 0.7, 0, cg, new THREE.Vector3()), K.place(VF1, 0.7, 0, cg, new THREE.Vector3()), this.root, fM); }
+    this.add(new THREE.Mesh(K.panel(VF0, VF1, 0, 0.7, cg, { t: 0.11, caps: [1], span: 10 }), fM));
+    { const g = K.panel(VF0, VF1, 0.7, 1, cg, { t: 0.11, caps: [0, 1], span: 10 }); this.parts.rudder = K.hinged(g, K.place(VF0, 0.7, 0, cg, new THREE.Vector3()), K.place(VF1, 0.7, 0, cg, new THREE.Vector3()), this.root, fM); }
     // engines: LEAP-type nacelles on pylons
     const nacM = new THREE.MeshPhysicalMaterial({ color: srgb(LV1), roughness: 0.3, clearcoat: 0.7, metalness: 0.1 });
     const lipM = new THREE.MeshStandardMaterial({ color: srgb(0xd4d7da), metalness: 0.95, roughness: 0.18 });
@@ -4784,7 +4858,7 @@ const SkinKit = {
   wingMat(s, opt = {}) { return new THREE.MeshPhysicalMaterial(Object.assign({ map: s.map, normalMap: s.normalMap, roughnessMap: s.roughnessMap, roughness: 1, metalness: 0.12, clearcoat: 0.3, clearcoatRoughness: 0.25, normalScale: new THREE.Vector2(0.6, 0.6) }, opt)); }
 };
 // what an add-on aircraft builder receives (it runs with `this` = the AircraftVisual being built)
-const MODEL_KIT_API = { THREE, ModelKit, SkinKit, canvasTex, bodyCanvas, sideText, panelBump, glowTexture, srgb, lerp, clamp, smoothstep, DEG, RAD, mulberry32, GLSL_LD };
+const MODEL_KIT_API = { THREE, Brand, ModelKit, SkinKit, canvasTex, bodyCanvas, sideText, panelBump, glowTexture, srgb, lerp, clamp, smoothstep, DEG, RAD, mulberry32, GLSL_LD };
 
 // the aircraft's own materials sample the sun shadow maps: wings shade the fuselage, the fuselage shades the gear
 function aircraftShadowPatch(root, player) {
@@ -8132,16 +8206,195 @@ const KEYMAP = [
   ['Flight', [['Pitch down / up', 'W / S  or  ↑ / ↓'], ['Roll left / right', 'A / D  or  ← / →'], ['Rudder left / right (nosewheel, tailwheel)', 'Q / E'], ['Throttle up / down', 'Shift / Ctrl  or  + / −'], ['Throttle 10 … 100 %', '1 … 9, 0'], ['Elevator trim nose down / up', '[ / ]'], ['Simulation rate 1× / 2× / 4×', 'T']]],
   ['Configuration', [['Flaps extend / retract (Concorde: nose droop)', 'F / V'], ['Landing gear', 'G'], ['Wheel brakes (hold) · with Q / E: differential', 'Space'], ['Parking brake', 'P'], ['Ground crew: pushback, taxi route, a stand after landing', 'Enter'], ['Speedbrake / spoilers', 'B'], ['Thrust reversers (hold, on ground)', 'R'], ['Landing lights / strobes', 'L / K']]],
   ['Autopilot and ILS (airliners, jets)', [['Autopilot on / off (holds heading and altitude)', 'Z'], ['Approach mode: capture the ILS localizer and glideslope, autoland', 'I'], ['NAV1: next ILS in range (tunes itself otherwise)', 'Y'], ['Autothrust on / off (holds speed)', 'X'], ['Heading bug −5° / +5°', ',  /  .'], ['Altitude −/+ 500 ft', 'Page Down / Page Up'], ['Speed −/+ 5 kt', 'End / Home']]],
-  ['View', [['Next camera', 'C'], ['Look around', 'Drag the view'], ['Zoom', 'Mouse wheel'], ['Map and teleport', 'M'], ['Minimap on / off', 'N'], ['Full screen (hold Esc to leave it)', 'O'], ['HUD on / off', 'U'], ['Live traffic labels on / off', 'J'], ['Controls (this list)', 'H'], ['Close the map / pause menu', 'Esc']]],
-  ['Gamepad', [['Pitch and roll', 'Left stick'], ['Rudder', 'Right stick ←→'], ['Throttle', 'RT / LT'], ['Brakes / gear / flaps', 'A / B / X Y'], ['Elevator trim', 'D-pad ↑ ↓'], ['Autopilot', 'Back'], ['Camera / map / menu', 'RB / LB / Start']]]
+  ['View', [['Next camera', 'C'], ['Look around', 'Drag the view'], ['Zoom', 'Mouse wheel'], ['Map and teleport', 'M'], ['Minimap on / off', 'N'], ['Full screen (hold Esc to leave it)', 'O'], ['HUD on / off', 'U'], ['Live traffic labels on / off', 'J'], ['Controls (this list)', 'H'], ['Close the map / pause menu', 'Esc']]]
 ];
+// ---------------------------------------------------------------------
+// CONTROL NAMES — what to press, for the device in the player's hands
+// ---------------------------------------------------------------------
+const PAD_LABELS = { //      0    1    2    3    4     5     6     7     8         9
+  xbox: ['A', 'B', 'X', 'Y', 'LB', 'RB', 'LT', 'RT', 'View', 'Menu'],
+  ps: ['✕', '○', '□', '△', 'L1', 'R1', 'L2', 'R2', 'Create', 'Options'],
+  switch: ['B', 'A', 'Y', 'X', 'L', 'R', 'ZL', 'ZR', '−', '+']
+};
+// [what it does, keyboard, controller (numbers are buttons), touch]
+const BASICS = {
+  pull: ['Nose up', ['S'], ['Left stick ↓'], 'Stick ↓'],
+  push: ['Nose down', ['W'], ['Left stick ↑'], 'Stick ↑'],
+  turn: ['Turn left / right', ['A', 'D'], ['Left stick ← →'], 'Stick ← →'],
+  power: ['More power', ['Shift'], [7], 'Right slider ↑'],
+  slow: ['Less power', ['Ctrl'], [6], 'Right slider ↓'],
+  steer: ['Steer on the ground', ['Q', 'E'], [4, 5], '◀ Rud  Rud ▶'],
+  brake: ['Brakes (hold)', ['Space'], [0], 'Brake'],
+  gear: ['Wheels up / down', ['G'], [1], 'Gear'],
+  flaps: ['Flaps out / in, for slow flight', ['F', 'V'], ['D-pad ↓ ↑'], 'Flaps+ Flaps−'],
+  look: ['Look around', ['Drag the mouse'], ['Right stick'], 'Drag the view'],
+  cam: ['Change the view', ['C'], [2], 'Camera'],
+  map: ['Map', ['M'], [8], 'Map'],
+  menu: ['Menu', ['Esc'], [9], 'Menu']
+};
+const PAD_MORE = [['Ground crew, engine start', 3], ['Autopilot on / off', 'Press right stick'], ['Automatic landing approach (ILS)', 'Press left stick'], ['Parking brake', 'D-pad ←'], ['Speedbrake', 'D-pad →'], ['Reverse thrust after landing (hold)', 6], ['In menus: choose / back', [0, 1]], ['In menus: switch tab', [4, 5]]];
+
+// =====================================================================
+// CONTROLLERS — Xbox, PlayStation, Switch Pro and anything else with the
+// standard layout, plus flight sticks. Polled every frame in every state,
+// so a controller can also work the menus and the map.
+// =====================================================================
+class PadInput {
+  constructor(game) {
+    this.g = game; this.p = null; this.idx = -1; this.last = new Map(); this.was = []; this.now = []; this.stick = false; this.kind = 'xbox';
+    this.fly = null; this.rep = 0; this.dir = ''; this.sel = null; this.lever = [null, null];
+    addEventListener('gamepadconnected', e => { this.adopt(e.gamepad); this.g.toast(this.stick ? 'Flight stick connected' : 'Controller connected'); });
+    addEventListener('gamepaddisconnected', e => { if (e.gamepad.index !== this.idx) return; this.p = null; this.idx = -1; this.fly = null; this.mark(null); this.g.input.setDevice(IS_TOUCH ? 'touch' : 'keys'); if (this.g.state === 'flight') { this.g.pause(true); } });
+  }
+  adopt(p) {
+    if (p.index === this.idx) return;
+    const id = p.id.toLowerCase(); this.idx = p.index; this.stick = p.mapping !== 'standard'; this.lever = [null, null];
+    this.kind = /054c|sony|playstation|dualsense|dualshock/.test(id) ? 'ps' : /057e|nintendo|switch/.test(id) ? 'switch' : 'xbox';
+    this.was = p.buttons.map(b => b.pressed); this.now = this.was.slice(); this.g.input.setDevice('pad', true);
+  }
+  label(b) { return this.stick ? 'Button ' + (b + 1) : PAD_LABELS[this.kind][b]; }
+  // the pad in use is the one last touched (Windows often lists phantom devices next to the real one)
+  pick() {
+    let list = []; try { list = [...(navigator.getGamepads ? navigator.getGamepads() : [])].filter(p => p && p.connected); } catch (e) { }
+    let moved = null;
+    for (const p of list) {
+      const v = [...p.axes, ...p.buttons.map(b => b.value)], o = this.last.get(p.index);
+      if (!o || o.length !== v.length) { this.last.set(p.index, v); continue; }
+      if (v.some((x, i) => Math.abs(x - o[i]) > 0.3)) { this.last.set(p.index, v); moved = p; }
+    }
+    if (moved) { this.adopt(moved); this.g.input.setDevice('pad'); }
+    else if (this.idx < 0 && list.length) this.adopt(list.find(p => p.mapping === 'standard') || list[0]);
+    return list.find(p => p.index === this.idx) || null;
+  }
+  hit(b) { return !!this.now[b] && !this.was[b]; }
+  held(b) { return !!this.now[b]; }
+  poll(dt) {
+    const p = this.p = this.pick(); this.fly = null;
+    if (!p) return;
+    this.was = this.now; this.now = p.buttons.map(b => b.pressed || b.value > 0.5);
+    // dead zone, then expo: fine near the centre, full authority at the stop
+    const dz = (v, d = 0.09) => (Math.abs(v) < d ? 0 : (v - Math.sign(v) * d) / (1 - d)), ex = v => 0.38 * v + 0.62 * v * v * v, A = i => p.axes[i] || 0, B = i => (p.buttons[i] ? p.buttons[i].value : 0);
+    const g = this.g, x = dz(A(0)), y = dz(A(1)), rx = this.stick ? 0 : dz(A(2), 0.12), ry = this.stick ? 0 : dz(A(3), 0.12);
+    const box = this.menu();
+    if (box) { this.nav(box, dt, x, y); return; }
+    this.mark(null);
+    if (g.map.open) { this.driveMap(dt, x, y); return; }
+    if (g.state !== 'flight') { if (this.hit(9) && !this.stick) g.input.escape(); return; }
+    const F = this.fly = { roll: ex(x), pitch: ex(y), yaw: 0, l: false, r: false, thr: 0, brake: this.held(0) ? 1 : 0, reverse: false }, f = g.fm;
+    if (this.now.some((v, i) => v && !this.was[i])) g.audio.start();
+    if (this.hit(1)) g.toggleGear(); if (this.hit(2)) g.cycleCamera();
+    if (this.hit(3) && !g.aero.action()) g.toast('Nothing to ask the ground crew for right now');
+    if (this.stick) {
+      // flight stick (browsers give the raw axes): twist is axis 5, the throttle lever axis 6 or 2, and a lever only takes
+      // over once it is moved
+      F.yaw = ex(dz(A(5), 0.15));
+      [6, 2].forEach((i, k) => { if (i >= p.axes.length) return; const v = p.axes[i], o = this.lever[k]; if (o === null) { this.lever[k] = v; return; } if (Math.abs(v - o) > 0.02) { this.lever[k] = v; f.throttle = clamp((1 - v) / 2, 0, 1); if (g.ap.athr) g.setATHR(false); } });
+      if (this.hit(4)) g.setFlaps(f.flapIdx - 1); if (this.hit(5)) g.setFlaps(f.flapIdx + 1);
+      return;
+    }
+    F.l = this.held(4); F.r = this.held(5); F.thr = B(7) - B(6);
+    F.reverse = B(6) > 0.5 && f.wow && f.throttle < 0.01 && f.gs > 8;
+    if (this.hit(8)) g.map.show(false); if (this.hit(9)) g.input.escape();
+    if (this.hit(10)) g.toggleAppr(); if (this.hit(11)) g.setAP(!g.ap.on);
+    if (this.hit(12)) g.setFlaps(f.flapIdx - 1); if (this.hit(13)) g.setFlaps(f.flapIdx + 1);
+    if (this.hit(14)) { f.parkBrake = !f.parkBrake; g.toast(f.parkBrake ? 'Parking brake set' : 'Parking brake released'); }
+    if (this.hit(15)) { g.speedbrake = !g.speedbrake; g.toast(g.speedbrake ? 'Speedbrake out' : 'Speedbrake in'); }
+    if (rx || ry) { g.cam.dragging = this.looking = true; g.cam.look(-rx * 620 * dt, -ry * 420 * dt); } else if (this.looking) { this.looking = false; g.cam.dragging = false; }
+  }
+  // the menu on top, if any
+  menu() {
+    const g = this.g, on = id => !$(id).classList.contains('hidden');
+    for (const id of ['confirmModal', 'controlsModal', 'settingsModal', 'setupModal']) if (on(id)) return $(id);
+    if (g.map.open) return on('mapCard') ? $('mapCard') : null;
+    if (g.gate) return null;
+    if (g.state === 'paused') return $('pause'); if (g.state === 'hangar') return $('hangar');
+    return g.state === 'flight' && g.fm.crashed && on('report') ? $('report') : null;
+  }
+  mark(el) { if (this.sel === el) return; if (this.sel) this.sel.classList.remove('padsel'); this.sel = el; if (el) { el.classList.add('padsel'); el.scrollIntoView({ block: 'nearest' }); if (el.tagName !== 'INPUT' || el.type !== 'text') el.focus({ preventScroll: true }); } }
+  nav(box, dt, x, y) {
+    const g = this.g, items = [...box.querySelectorAll('button,select,input:not([type=text]),summary')].filter(e => !e.disabled && !e.closest('.tabs') && e.getClientRects().length);
+    const main = box.querySelector('.primary,.main,#cfOk,.mc-b .btn-amber');
+    if (!items.includes(this.sel)) this.mark(items.includes(main) ? main : items[0] || null);
+    let s = this.sel; const ax = Math.abs(x) > Math.abs(y);
+    let d = this.held(12) ? 'u' : this.held(13) ? 'd' : this.held(14) ? 'l' : this.held(15) ? 'r' : ax && x > 0.5 ? 'r' : ax && x < -0.5 ? 'l' : y > 0.5 ? 'd' : y < -0.5 ? 'u' : '';
+    if (d !== this.dir) { this.dir = d; this.rep = 0.38; } else if (d && (this.rep -= dt) <= 0) this.rep = 0.11; else d = '';
+    if (d && s) {
+      const step = d === 'r' ? 1 : d === 'l' ? -1 : 0;
+      if (step && s.tagName === 'SELECT') this.option(s, step);
+      else if (step && s.type === 'range') { s.value = +s.value + step * Math.max(+s.step, (s.max - s.min) / 40); s.dispatchEvent(new Event('input', { bubbles: true })); }
+      else { // nearest item that way
+        const c = e => { const r = e.getBoundingClientRect(); return [r.left + r.width / 2, r.top + r.height / 2, r]; }, [sx, sy, sr] = c(s); let best = null, bd = Infinity;
+        for (const e of items) { if (e === s) continue; const [ex, ey, r] = c(e), v = d === 'u' || d === 'd', a = v ? (ey - sy) * (d === 'd' ? 1 : -1) : (ex - sx) * step; if (a < 4) continue;
+          const o = v ? Math.max(0, r.left - sr.right, sr.left - r.right) + Math.abs(r.left - sr.left) * 0.15 : Math.max(0, r.top - sr.bottom, sr.top - r.bottom) * 3; const q = a + o * 2; if (q < bd) { bd = q; best = e; } }
+        if (best) { this.mark(best); g.audio.play('click'); }
+      }
+      s = this.sel;
+    }
+    if (this.hit(4) || this.hit(5)) { const t = box.querySelectorAll('.tabs button,.seg button'), i = [...t].findIndex(b => b.classList.contains('on')); if (t.length) { t[(i + (this.hit(5) ? 1 : t.length - 1)) % t.length].click(); this.mark(null); } }
+    else if (this.hit(0) && s) { g.audio.start(); if (s.tagName === 'SELECT') this.option(s, 1); else s.click(); }
+    else if (this.hit(1)) { if (box.id === 'confirmModal') $('cfCancel').click(); else if (box.id === 'mapCard') g.map.select(null); else if (box.id !== 'hangar' && box.id !== 'report') g.input.escape(); }
+    else if (this.hit(9) && !this.stick) { if (box.id === 'hangar') { g.audio.start(); g.ui.fly(); } else if (box.id === 'pause') g.input.escape(); }
+  }
+  option(s, step) { const n = s.options.length; s.selectedIndex = (s.selectedIndex + step + n) % n; s.dispatchEvent(new Event('change', { bubbles: true })); }
+  driveMap(dt, x, y) {
+    const m = this.g.map, B = i => (this.p.buttons[i] ? this.p.buttons[i].value : 0), z = this.stick ? 0 : B(7) - B(6);
+    if (z) m.zoom = clamp(m.zoom + z * dt * 2.5, 3, 18.5);
+    if (x || y) { m.follow = false; $('mapFollow').classList.remove('on'); const s = 256 * Math.pow(2, m.zoom); m.lon = m.ilon(m.wx(m.lon) + x * 620 * dt / s); m.lat = m.ilat(clamp(m.wy(m.lat) + y * 620 * dt / s, 0.001, 0.999)); }
+    if (this.hit(1) || (this.hit(8) && !this.stick)) { m.close(); return; }
+    if (this.hit(0)) { const e = { clientX: innerWidth / 2, clientY: innerHeight / 2 }, a = m.hitAirport(e); if (a) m.select(a); else if (m.pickMode) m.pick(e); else this.g.ui.confirmTeleport(m.lat, m.lon, null); }
+  }
+  rumble(strong, ms) { try { const v = this.p && this.g.input.device === 'pad' && this.p.vibrationActuator; if (v) v.playEffect('dual-rumble', { duration: ms, strongMagnitude: clamp(strong, 0, 1), weakMagnitude: clamp(strong * 0.6, 0, 1) }).catch(() => { }); } catch (e) { } }
+}
+
+// =====================================================================
+// COACH — the first flight, one short instruction at a time. Each step
+// waits until the player has done it. Runs once; "Teach me" in Controls
+// brings it back.
+// =====================================================================
+class Coach {
+  constructor(game) { this.g = game; this.el = $('coach'); this.steps = null; $('coachSkip').onclick = () => { this.finish(); $('gl').focus(); }; }
+  begin() {
+    const g = this.g, f = g.fm, fixed = f.T.gearFixed; this.stop();
+    if (Store.get('sky2_coach', 0) || g.mission || g.challenge || g.sel.start === 'gate' || g.sel.start === 'hold') return;
+    const turn = { t: 'Tilt the wings to turn', k: ['turn'], s: 'Tilt the other way to fly straight again.', done: (f, dt) => { if (Math.abs(f.bank) > 7) this.acc += dt; return this.acc > 1.2; } };
+    const bye = { t: 'You have control. Enjoy the flight!', k: ['cam', 'map', 'menu'], s: 'View, map and menu', done: () => this.age > 9 };
+    this.steps = f.wow ? [
+      { t: 'Hold for full power', k: ['power'], done: f => f.throttle > 0.9 },
+      { t: 'Keep to the middle of the runway', k: ['steer'], s: f => 'Speed ' + Math.round(f.ias / KT) + ' of ' + f.T.vr + ' knots', done: f => f.ias / KT >= f.T.vr || !f.wow },
+      { t: 'Gently pull the nose up to take off', k: ['pull'], done: f => !f.wow && f.agl > 15 },
+      ...(fixed ? [] : [{ t: 'Raise the wheels', k: ['gear'], done: f => !f.gearCmd }]), turn, bye
+    ] : [
+      { t: 'Move the nose up and down', k: ['pull', 'push'], done: (f, dt) => { if (Math.abs(g.ctl.pitch) > 0.15) this.acc += dt; return this.acc > 1; } }, turn,
+      { t: 'Change your speed', k: ['power', 'slow'], done: f => Math.abs(f.throttle - this.thr0) > 0.1 }, bye];
+    this.i = -1; this.next();
+  }
+  next() { if (++this.i >= this.steps.length) return this.finish(); this.acc = 0; this.age = 0; this.thr0 = this.g.fm.throttle; this.paint(); this.el.classList.remove('hidden'); this.el.classList.remove('in'); void this.el.offsetWidth; this.el.classList.add('in'); }
+  paint() { const s = this.steps && this.steps[this.i]; if (!s) return; $('coachT').textContent = s.t; $('coachK').innerHTML = s.k.map(k => this.g.input.keysFor(k)).join(''); this.sub(s); $('coachN').textContent = (this.i + 1) + ' / ' + this.steps.length; }
+  sub(s) { const v = typeof s.s === 'function' ? s.s(this.g.fm) : s.s || ''; if ($('coachS').textContent !== v) $('coachS').textContent = v; }
+  update(dt) {
+    if (!this.steps) return; const f = this.g.fm; if (f.crashed) return this.stop();
+    const s = this.steps[this.i]; this.age += dt; this.sub(s); if (this.age > 0.6 && s.done(f, dt)) { if (this.i < this.steps.length - 1) this.g.audio.play('click'); this.next(); }
+  }
+  stop() { this.steps = null; this.el.classList.add('hidden'); }
+  finish() { Store.set('sky2_coach', 1); this.stop(); }
+}
 class Input {
   constructor(game) {
-    this.g = game; this.keys = new Set(); this.pad = null; this.padSeen = false;
+    this.g = game; this.keys = new Set(); this.device = IS_TOUCH ? 'touch' : 'keys'; this.pad = new PadInput(game);
     this.c = { pitch: 0, roll: 0, yaw: 0, brake: 0, tiller: 0 };
     addEventListener('keydown', e => this.down(e)); addEventListener('keyup', e => { this.keys.delete(e.code); });
     addEventListener('blur', () => this.keys.clear());
-    addEventListener('gamepadconnected', () => { this.padSeen = true; this.g.toast('Gamepad connected: left stick flies, triggers set thrust'); });
+    addEventListener('pointerdown', e => { if (e.isTrusted) this.setDevice(e.pointerType === 'touch' ? 'touch' : 'keys'); }, true);
+    document.body.dataset.dev = this.device;
+  }
+  // the device last used: every hint on screen names its keys or buttons
+  setDevice(d, force) {
+    if (d === this.device && !force) return; this.device = d; document.body.dataset.dev = d; if (d !== 'pad') this.pad.mark(null);
+    const g = this.g; if (g.ui) g.ui.syncDevice(); if (g.coach) g.coach.paint();
+  }
+  keysFor(id, dev = this.device) {
+    const b = BASICS[id]; if (dev === 'touch') return `<kbd>${b[3]}</kbd>`;
+    return (dev === 'pad' ? b[2] : b[1]).map(k => `<kbd>${typeof k === 'number' ? this.pad.label(k) : k}</kbd>`).join('');
   }
   // Esc closes whatever is on top (settings, controls list, map) before it touches the pause menu. It never leaves
   // full screen: the keyboard lock taken in full screen keeps the key for the page (hold Esc to exit instead).
@@ -8156,9 +8409,10 @@ class Input {
   down(e) {
     const g = this.g, k = e.code;
     if (e.target && (e.target.tagName === 'INPUT' && e.target.type === 'text')) return;
+    this.setDevice('keys');
     if (k === 'Escape') { e.preventDefault(); if (!e.repeat) this.escape(); return; }
     if (k === 'KeyO' && !e.repeat && !e.ctrlKey && !e.metaKey && !e.altKey) { FullScreen.toggle(); return; }
-    if (g.state === 'hangar') { if (k === 'Enter' && !g.gate && !g.map.open) { e.preventDefault(); g.ui.fly(); } return; }
+    if (g.state === 'hangar') { if (k === 'KeyH' && !e.repeat) { if ($('controlsModal').classList.contains('hidden')) g.ui.openControls(); else $('controlsModal').classList.add('hidden'); return; } if (k === 'Enter' && $('controlsModal').classList.contains('hidden') && !g.gate && !g.map.open) { e.preventDefault(); g.ui.fly(); } return; }
     if (g.state !== 'flight') return;
     // with Ctrl held for throttle, Ctrl+W / Ctrl+S / Ctrl+D would close, save or bookmark the page: keep them in the game
     if (e.ctrlKey && /^Key[WSDAQEN]$/.test(k)) e.preventDefault();
@@ -8178,7 +8432,7 @@ class Input {
       case 'KeyC': g.cycleCamera(); break;
       case 'KeyM': g.map.open ? g.map.close() : g.map.show(false); break;
       case 'KeyN': g.toggleMinimap(); break;
-      case 'KeyH': $('controlsModal').classList.toggle('hidden'); break;
+      case 'KeyH': if ($('controlsModal').classList.contains('hidden')) g.ui.openControls(); else $('controlsModal').classList.add('hidden'); break;
       case 'KeyU': g.settings.hud = g.settings.hud === 'off' ? 'on' : 'off'; g.saveSettings(); break;
       case 'KeyJ': g.settings.trafficLabels = g.settings.trafficLabels === false; g.saveSettings(); g.toast('Traffic labels ' + (g.settings.trafficLabels ? 'on' : 'off')); break;
       case 'KeyL': g.lights.landing = !g.lights.landing; g.toast('Landing lights ' + (g.lights.landing ? 'on' : 'off')); break;
@@ -8201,7 +8455,7 @@ class Input {
     const ax = (neg, pos) => (pos ? 1 : 0) - (neg ? 1 : 0);
     const kp = ax(K.has('KeyW') || K.has('ArrowUp'), K.has('KeyS') || K.has('ArrowDown'));
     const kr = ax(K.has('KeyA') || K.has('ArrowLeft'), K.has('KeyD') || K.has('ArrowRight'));
-    const ky = ax(K.has('KeyQ'), K.has('KeyE'));
+    const P = this.pad.fly, ky = ax(K.has('KeyQ') || (P && P.l), K.has('KeyE') || (P && P.r));
     // keys ramp toward full deflection with an ease-in (a tap is a small, precise correction, a hold reaches the stop in
     // about 0.7 s), reverse quickly and recentre quickly when released
     const ramp = (v, t, up, back) => {
@@ -8213,21 +8467,8 @@ class Input {
     if (K.has('ShiftLeft') || K.has('ShiftRight') || K.has('Equal') || K.has('NumpadAdd')) thrD += 1;
     if (K.has('ControlLeft') || K.has('ControlRight') || K.has('Minus') || K.has('NumpadSubtract')) thrD -= 1;
     let trimD = (K.has('BracketRight') ? 1 : 0) - (K.has('BracketLeft') ? 1 : 0);
-    // gamepad
-    const pads = navigator.getGamepads ? navigator.getGamepads() : [];
-    const p = pads && [...pads].find(q => q && q.connected);
-    if (p) {
-      // radial dead zone, then expo: linear enough near centre for fine control, full authority at the stop
-      const dz = v => (Math.abs(v) < 0.07 ? 0 : (v - Math.sign(v) * 0.07) / 0.93), ex = v => 0.38 * v + 0.62 * v * v * v;
-      const lx = dz(p.axes[0] || 0), ly = dz(p.axes[1] || 0), rx = dz(p.axes[2] || 0);
-      roll += ex(lx); pitch += ex(ly); yaw += ex(rx);
-      const rt = p.buttons[7] ? p.buttons[7].value : 0, lt = p.buttons[6] ? p.buttons[6].value : 0; thrD += rt - lt;
-      if (p.buttons[0] && p.buttons[0].pressed) brake = 1;
-      if (p.buttons[12] && p.buttons[12].pressed) trimD -= 1; if (p.buttons[13] && p.buttons[13].pressed) trimD += 1;
-      const edge = i => { const pr = p.buttons[i] && p.buttons[i].pressed, was = this['_b' + i]; this['_b' + i] = pr; return pr && !was; };
-      if (edge(1)) g.toggleGear(); if (edge(2)) g.setFlaps(f.flapIdx + 1); if (edge(3)) g.setFlaps(f.flapIdx - 1);
-      if (edge(5)) g.cycleCamera(); if (edge(4)) (g.map.open ? g.map.close() : g.map.show(false)); if (edge(9)) this.escape(); if (edge(8)) g.setAP(!g.ap.on);
-    }
+    // controller (read once a frame by PadInput)
+    if (P) { roll += P.roll; pitch += P.pitch; yaw += P.yaw; thrD += P.thr; if (P.brake) brake = 1; }
     if (trimD) { f.trim = clamp(f.trim + trimD * dt * 0.3, -1, 1); if (f.ctl) f.ctl.trimHold = false; }
     // touch
     if (g.touch && g.touch.on) { const t = g.touch; pitch += t.stick.y; roll += t.stick.x; if (t.hold.rudL) yaw -= 1; if (t.hold.rudR) yaw += 1; if (t.hold.brake) brake = 1; }
@@ -8235,7 +8476,7 @@ class Input {
     if (g.testCtl) { pitch = g.testCtl.pitch || 0; roll = g.testCtl.roll || 0; if (g.testCtl.brake) brake = 1; } // automation hook
     if (g.settings.invert) pitch = -pitch;
     c.pitch = clamp(pitch, -1, 1); c.roll = clamp(roll, -1, 1); c.yaw = clamp(yaw, -1, 1); c.brake = brake;
-    c.reverse = K.has('KeyR');
+    c.reverse = K.has('KeyR') || !!(P && P.reverse);
     return c;
   }
 }
@@ -9191,9 +9432,9 @@ class Hangar {
     const SG = new ShellBuilder(), sw = Math.min(W * 0.62, 60), shh = sw * 0.22, sy = Math.min(He * 0.5, wy0 - shh - 0.4) + 0.3;
     SG.quad([sw / 2, sy, zB - 0.03], [-sw / 2, sy, zB - 0.03], [-sw / 2, sy + shh, zB - 0.03], [sw / 2, sy + shh, zB - 0.03], [0, 0, -1], wall, 1, [[0, 0], [1, 0], [1, 1], [0, 1]]);
     if (!this.signTex) this.signTex = canvasTex(1024, 228, (c, w, h) => {
-      c.clearRect(0, 0, w, h); c.fillStyle = 'rgba(20,32,58,0.96)'; c.font = '900 150px "Segoe UI", Arial, sans-serif'; c.textAlign = 'center'; c.textBaseline = 'alphabetic';
-      c.fillText('SKYFALL', w / 2, 150); c.fillStyle = 'rgba(226,120,30,0.95)'; c.fillRect(w * 0.12, 168, w * 0.76, 12);
-      c.fillStyle = 'rgba(20,32,58,0.9)'; c.font = '700 34px "Segoe UI", Arial, sans-serif'; c.fillText('AIRCRAFT MAINTENANCE  ·  HANGAR 2', w / 2, 220);
+      c.clearRect(0, 0, w, h); Brand.mark(c, 116, 114, 104, Brand.navy, '#e2781e');
+      c.fillStyle = 'rgba(20,32,58,0.96)'; c.save(); c.translate(634, 84); Brand.word(c, 176); c.restore();
+      c.font = '600 37px "Saira Semi Condensed", Arial, sans-serif'; c.textAlign = 'left'; c.textBaseline = 'alphabetic'; c.fillText('AIRCRAFT MAINTENANCE  ·  HANGAR 2', 268, 206);
     });
     this.u.uMap.value = this.signTex;
     const sign = new THREE.Mesh(SG.build(), this.paintMat);
@@ -10906,7 +11147,7 @@ class Game {
     $('tbMini').onclick = e => { e.stopPropagation(); this.toggleMinimap(); }; $('tbMap').onclick = e => { e.stopPropagation(); this.map.open ? this.map.close() : this.map.show(false); }; $('tbPause').onclick = e => { e.stopPropagation(); this.pause(true); };
     this.rwyOverlay = new RunwayOverlay(this.scene);
     this.cam = new CameraRig(); this.hangar = new Hangar(this); this.hud = new HUD($('hud')); this.audio = new AudioEngine(); this.input = new Input(this);
-    this.map = new MapView(this); this.touch = new TouchControls(this); this.ui = new UI(this); document.body.classList.toggle('tdev', IS_TOUCH);
+    this.map = new MapView(this); this.touch = new TouchControls(this); this.coach = new Coach(this); this.ui = new UI(this); document.body.classList.toggle('tdev', IS_TOUCH);
     status(0.5, 'Building aircraft');
     this.env = {
       groundHeight: (x, z) => Elev.height(x, z), isWater: (x, z) => Elev.isWater(x, z), surface: (x, z) => (Elev.onRunway(x, z) || this.aero.paved(x, z) ? 'runway' : 'grass'), waterLevel: (x, z) => (Elev.isWater(x, z) ? 0 : -1e9),
@@ -11325,7 +11566,7 @@ class Game {
     this.audio.start(); this.audio.setType(this.fm.T.id);
     if (this.mission && this.mission.originKey) { const k = this.mission.originKey, r = this.runways.find(q => q.apt === k.apt && q.id === k.id); if (r) this.selRunway = r; } // a restart begins at the origin again
     this.placeForStart(false);
-    this.state = 'loading'; document.body.dataset.screen = 'flight';
+    this.state = 'loading'; document.body.dataset.screen = 'flight'; this.coach.stop();
     $('hangar').classList.add('hidden'); $('flightui').classList.remove('hidden'); $('report').classList.add('hidden');
     $('apPanel').classList.toggle('hidden', !this.fm.T.autopilot);
     const touch = this.touch && (this.settings.touch === 'on' || (this.settings.touch === 'auto' && IS_TOUCH));
@@ -11348,7 +11589,7 @@ class Game {
       const C = this.challenge;
       const rem = this.aero.my && this.aero.my.s.remote, req = rem ? 'Request taxi' : 'Request pushback';
       if (this._gateAt && this.aero.my && !this.mission) this.say(this.aero.groundName(), `Skyfall ${this.fm.T.call || ''}, stand ${this.aero.my.s.ref}. ${rem ? 'Call for taxi' : 'Request pushback'} when ready.`);
-      setTimeout(() => { if (this.state !== 'flight') return; if (this._gateAt && !C) this.toast(touch ? `Parked ${rem ? 'on the apron' : 'at the gate'}, engines off: tap ${req} when ready` : `Parked ${rem ? 'on the apron' : 'at the gate'}, engines off: Enter (or the ${req} button) when ready`, 6500); else if (C) this.toast(C.title + ': ' + C.brief, 6500); else if (touch) this.toast('Left pad flies, right slider sets thrust · Camera and Map buttons are top right', 6000); else this.toast('C changes the camera · H shows every control · drag the view to look around', 6500); }, 700);
+      setTimeout(() => { if (this.state !== 'flight') return; if (this._gateAt && !C) this.toast(touch ? `Parked ${rem ? 'on the apron' : 'at the gate'}, engines off: tap ${req} when ready` : `Parked ${rem ? 'on the apron' : 'at the gate'}, engines off: press ${this.input.device === 'pad' ? this.input.pad.label(3) : 'Enter'} (or the ${req} button) when ready`, 6500); else if (C) this.toast(C.title + ': ' + C.brief, 6500); else if (touch && this.coach.steps) return; else if (touch) this.toast('Left pad flies, right slider sets thrust · Camera and Map buttons are top right', 6000); else if (!this.coach.steps) this.toast(this.input.device === 'pad' ? `${this.input.pad.label(2)} changes the view · ${this.input.pad.label(9)} opens the menu` : 'C changes the view · H shows the controls · drag to look around', 6500); }, 700);
     }, null, 'Preparing ' + where);
   }
   // LOADING GATE — the scene keeps streaming and rendering behind the loading screen (the simulation is frozen) until
@@ -11388,6 +11629,7 @@ class Game {
     // slow GPU does not start every flight with a few seconds of full-resolution stutter
     this.gate = null; this.core.resize(); this.frameT = 1 / 60;
     if (G.toState) { this.state = G.toState; this.last = performance.now(); }
+    if (G.toState === 'flight' && !G.report && this.flightT < 1) this.coach.begin();
     const L = $('loading'); L.classList.add('gone'); this._ldHide = setTimeout(() => L.classList.add('hidden'), 900);
     $('ldNote').textContent = '';
     if (G.done) G.done();
@@ -11499,12 +11741,13 @@ class Game {
     requestAnimationFrame(tt => this.loop(tt));
     // a paused flight needs no 60 Hz 3D behind its menu; the frame-rate setting caps the rest. The 3 ms
     // slack lets a 30 fps cap land on every second tick of a 60 Hz display instead of drifting.
-    const cap = this.state === 'paused' ? 12 : this.fpsCap();
+    const cap = this.state === 'paused' ? (this.input.device === 'pad' ? 30 : 12) : this.fpsCap();
     if (cap && t - this.last < 1000 / cap - 3) return;
     let dt = (t - this.last) / 1000; this.last = t; if (!(dt > 0)) dt = 1 / 60; dt = Math.min(dt, 0.1);
     try { this.frame(dt); } catch (e) { console.error(e); this.ui.error(e); }
   }
   frame(dt) {
+    if (this.state !== 'boot') this.input.pad.poll(dt);
     const f = this.fm, st = this.state;
     SU.uTime.value += dt;
     this.store.pump();
@@ -11547,7 +11790,7 @@ class Game {
     // ---------------- simulation ----------------
     if (st === 'flight') {
       this.flightT += dt;
-      const ctl = this.ctl = this.input.update(dt);
+      const ctl = this.ctl = this.input.update(dt); this.coach.update(dt);
       this.env.turb = this.weather.localTurb; this.env.dT = this.weather.p.live && this.liveWx.T ? this.liveWx.T.dT : this.weather.p.dT || 0;
       const inp = { pitch: ctl.pitch, roll: ctl.roll, yaw: ctl.yaw, brake: ctl.brake, speedbrake: this.speedbrake ? 1 : 0, reverse: ctl.reverse, assist: this.settings.assist, autoTrim: this.settings.autoTrim !== false };
       this.nav.update(dt); this.approach(dt, inp);
@@ -11572,7 +11815,7 @@ class Game {
       this.rebase();
       // brakes held for a start on a sloping runway: let go at take-off power
       if (this._spawnPark && (f.throttle > 0.3 || f.gs > 3 || !f.wow)) this._spawnPark = false;
-      if (f.engOff && f.wow && f.throttle > 0.3 && f.engStartT < 0 && this.flightT - (this._engNag || -99) > 8) { this._engNag = this.flightT; this.toast(IS_TOUCH ? 'The engines are off: tap Start engines' : 'The engines are off: press Enter to start them'); }
+      if (f.engOff && f.wow && f.throttle > 0.3 && f.engStartT < 0 && this.flightT - (this._engNag || -99) > 8) { this._engNag = this.flightT; this.toast(IS_TOUCH ? 'The engines are off: tap Start engines' : this.input.device === 'pad' ? 'The engines are off: press ' + this.input.pad.label(3) + ' to start them' : 'The engines are off: press Enter to start them'); }
       if (this._autoPark) {
         if (!f.parkBrake) this._autoPark = false;
         else if (f.throttle > (this._autoParkThr || 0.5)) { f.parkBrake = false; this._autoPark = false; this.toast('Brakes released'); }
@@ -11675,7 +11918,7 @@ class Game {
     const f = this.fm;
     for (const e of f.events) {
       switch (e.type) {
-        case 'touchdown': {
+        case 'touchdown': { this.input.pad.rumble(0.25 + e.sink / 5, 220);
           const fpm = e.sink / FT * 60, k = clamp(fpm / 400, 0.3, 1.6);
           this.audio.play('touchdown', { k }); this.shakeT = clamp(fpm / 600, 0.2, 1);
           for (let i = 1; i < f.T.gear.length; i++) { const gp = f.T.gear[i].p, p = this.tmpV.set(gp[1], -gp[2], -gp[0]).applyQuaternion(this.renderQuat).add(this.renderPos); this.effects.tyreSmoke(p, f.vel, clamp(f.gs / 30, 0.5, 2.5)); }
@@ -11922,12 +12165,30 @@ class UI {
     $('timeFlow').value = String(g.sel.flow); $('timeFlow').onchange = e => { g.sel.flow = +e.target.value; g.saveSel(); };
     // pause menu
     $('pResume').onclick = () => g.pause(false); $('pRestart').onclick = () => g.restart(); $('pHangar').onclick = () => { $('pause').classList.add('hidden'); g.toHangar(); };
-    $('pMap').onclick = () => { g.pause(false); g.map.show(false); }; $('pControls').onclick = () => $('controlsModal').classList.remove('hidden');
+    $('pMap').onclick = () => { g.pause(false); g.map.show(false); }; $('pControls').onclick = $('btnHow').onclick = () => this.openControls();
+    document.querySelectorAll('#ctlDev button').forEach(b => b.onclick = () => this.showControls(b.dataset.d));
+    $('btnTeach').onclick = () => { Store.set('sky2_coach', 0); $('controlsModal').classList.add('hidden'); if (g.state === 'flight' || g.state === 'paused') { if (g.state === 'paused') g.pause(false); g.coach.begin(); if (!g.coach.steps) g.toast('Tips show on flights that start on the runway or in the air'); } else g.toast('Tips are on: press Fly'); };
     $('pSettings').onclick = () => this.openSetup('set'); $('pSetup').onclick = () => this.openSetup('ac');
     document.querySelectorAll('#smTabs button').forEach(b => b.onclick = () => this.openSetup(b.dataset.st));
     document.querySelectorAll('[data-close]').forEach(b => b.onclick = () => { $(b.dataset.close).classList.add('hidden'); if (b.dataset.close === 'setupModal') this.syncHangarSky(); });
-    $('ctlList').innerHTML = KEYMAP.map(([h, rows]) => `<h4>${h}</h4>` + rows.map(([a, k]) => `<div><span>${a}</span><span>${k}</span></div>`).join('')).join('');
+    this.syncDevice();
     this.renderAirports(''); this.renderAircraft(); this.renderSettings($('setBox')); this.renderChallenges(); this.renderMissions();
+  }
+  // ---- controls screen: the few things a new player needs first, everything else folded away ----
+  openControls() { this.showControls(this.g.input.device); $('controlsModal').classList.remove('hidden'); }
+  showControls(dev) {
+    const I = this.g.input, row = (a, k) => `<div><span>${a}</span><span>${k}</span></div>`, kb = k => (Array.isArray(k) ? k : [k]).map(x => `<kbd>${typeof x === 'number' ? I.pad.label(x) : x}</kbd>`).join('');
+    document.querySelectorAll('#ctlDev button').forEach(b => b.classList.toggle('on', b.dataset.d === dev));
+    $('ctlBasics').innerHTML = ['power', 'slow', 'pull', 'push', 'turn', 'steer', 'gear', 'brake', 'flaps', 'look', 'cam', 'map'].map(id => row(BASICS[id][0], I.keysFor(id, dev))).join('');
+    $('ctlMore').classList.toggle('hidden', dev === 'touch');
+    $('ctlList').innerHTML = dev === 'pad' ? PAD_MORE.map(([a, k]) => row(a, kb(k))).join('') : KEYMAP.map(([h, rows]) => `<h4>${h}</h4>` + rows.map(([a, k]) => row(a, k)).join('')).join('');
+    $('ctlNote').textContent = dev === 'pad' ? (I.pad.p ? (I.pad.stick ? 'Flight stick: twist to steer, use the lever for power. Buttons 5 and 6 move the flaps.' : 'Your controller is connected.') : 'Plug in or pair an Xbox, PlayStation or Switch controller, then press any button.') : dev === 'keys' ? 'The arrow keys also fly. Tap for a small move, hold for a big one.' : 'Turn your phone sideways for the best view.';
+  }
+  syncDevice() {
+    const I = this.g.input, d = I.device, hint = (id, t) => I.keysFor(id, d) + ' ' + t;
+    $('keyHints').innerHTML = [hint('power', 'power'), I.keysFor('pull', d) + (d === 'pad' ? ' nose up' : ' nose up'), hint('turn', 'turn'), hint('gear', 'wheels'), hint('cam', 'view'), hint('menu', 'menu')].join('<i></i>');
+    $('flyKey').textContent = d === 'pad' ? I.pad.label(0) : 'Enter'; document.querySelector('#gops kbd').textContent = d === 'pad' ? I.pad.label(3) : 'Enter';
+    if (!$('controlsModal').classList.contains('hidden')) this.showControls(d);
   }
   fly() { const g = this.g; g.challenge = null; g.mission = null; g.saveSel(); g.fly(); }
   // ---- flight setup from the pause menu: aircraft, sky and weather, settings; everything applies immediately ----
@@ -12105,12 +12366,12 @@ return Game;
 </script>
 <script>
 (function () {
-  var CDNS = ["https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js", "https://cdn.jsdelivr.net/npm/three@0.128.0/build/three.min.js"];
+  var CDNS = ["/vendor/three-r128.min.js", "https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js", "https://cdn.jsdelivr.net/npm/three@0.128.0/build/three.min.js"];
   var bar = document.querySelector('#ldBar i'), txt = document.getElementById('ldText');
   function status(p, t) { bar.style.width = Math.round(p * 100) + '%'; if (t) txt.textContent = t; }
   function fatal(title, msg) { document.getElementById('fatalTitle').textContent = title; document.getElementById('fatalMsg').innerHTML = msg; document.getElementById('fatal').classList.remove('hidden'); }
   function go() {
-    if (!window.THREE) return fatal('Three.js did not load', 'The 3D engine is fetched from a public CDN. Check your internet connection or content blocker, then reload.');
+    if (!window.THREE) return fatal('Three.js did not load', 'Check your internet connection or content blocker, then reload.');
     try { var c = document.createElement('canvas'); if (!(c.getContext('webgl2') || c.getContext('webgl'))) return fatal('WebGL is unavailable', 'Enable hardware acceleration in your browser settings, or try a current version of Chrome, Edge, Firefox or Safari.'); } catch (e) { }
     status(0.05, 'Starting systems');
     var Game;
@@ -12131,7 +12392,7 @@ return Game;
       var bases = ['/skyfall/', 'public/skyfall/'];
       (function tryBase(k) {
         if (k >= bases.length) { if (--left === 0) end(); return; }
-        var s = document.createElement('script'); s.src = bases[k] + f + '?v=3'; s.async = false;
+        var s = document.createElement('script'); s.src = bases[k] + f + '?v=5'; s.async = false;
         s.onload = function () { if (--left === 0) end(); }; s.onerror = function () { s.remove(); tryBase(k + 1); };
         document.head.appendChild(s);
       })(0);

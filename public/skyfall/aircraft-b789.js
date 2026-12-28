@@ -119,16 +119,18 @@
       const tailM = new THREE.MeshPhysicalMaterial({ color: srgb(0xe9eaeb), roughness: 0.36, clearcoat: 0.5, metalness: 0.08 });
       const hsR = Km.panel(HS0, HS1, 0, 0.7, cg, { t: 0.1, caps: [1] }); this.add(new THREE.Mesh(hsR, tailM)); this.add(new THREE.Mesh(Km.mirror(hsR), tailM));
       this.parts.elev = [surf(HS0, HS1, 0.7, 1, tailM, { t: 0.1 }), surf(HS0, HS1, 0.7, -1, tailM, { t: 0.1 })];
-      const finTex = canvasTex(512, 512, (c, w, h) => {
+      const VF0 = { vert: true, y: 2.4, d: 48.2, c: 10.6, t: 0.11 }, VF1 = { vert: true, y: 12.0, d: 48.2 + 9.6 * Math.tan(42 * DEG), c: 3.4, t: 0.1 };
+      const finTex = canvasTex(1024, 1024, (c, w, h) => {
+        if (this.liv.name === 'SKYFALL') { c.fillStyle = navy; c.fillRect(0, 0, w, h); K.Brand.fin(c, w, h, VF0, VF1); return; }
+        c.scale(w / 512, h / 512); w = h = 512;
         c.fillStyle = navy; c.fillRect(0, 0, w, h);
         c.fillStyle = amber; c.beginPath(); c.moveTo(0, h * 0.9); c.bezierCurveTo(w * 0.3, h * 0.7, w * 0.62, h * 0.35, w, h * 0.04); c.lineTo(w, h * 0.13); c.bezierCurveTo(w * 0.62, h * 0.45, w * 0.3, h * 0.78, 0, h * 0.98); c.closePath(); c.fill();
         c.strokeStyle = '#f4f4f2'; c.lineWidth = 15; c.beginPath(); c.arc(w * 0.48, h * 0.46, w * 0.16, 0, Math.PI * 2); c.stroke();
         c.fillStyle = '#f4f4f2'; c.beginPath(); c.moveTo(w * 0.35, h * 0.54); c.lineTo(w * 0.66, h * 0.34); c.lineTo(w * 0.44, h * 0.44); c.closePath(); c.fill();
       }, { flipY: false });
       const fM = new THREE.MeshPhysicalMaterial({ map: finTex, roughness: 0.3, clearcoat: 0.75 });
-      const VF0 = { vert: true, y: 2.4, d: 48.2, c: 10.6, t: 0.11 }, VF1 = { vert: true, y: 12.0, d: 48.2 + 9.6 * Math.tan(42 * DEG), c: 3.4, t: 0.1 };
-      this.add(new THREE.Mesh(Km.panel(VF0, VF1, 0, 0.7, cg, { t: 0.11, caps: [1] }), fM));
-      this.parts.rudder = Km.hinged(Km.panel(VF0, VF1, 0.7, 1, cg, { t: 0.11, caps: [0, 1] }), Km.place(VF0, 0.7, 0, cg, V3()), Km.place(VF1, 0.7, 0, cg, V3()), this.root, fM);
+      this.add(new THREE.Mesh(Km.panel(VF0, VF1, 0, 0.7, cg, { t: 0.11, caps: [1], span: 10 }), fM));
+      this.parts.rudder = Km.hinged(Km.panel(VF0, VF1, 0.7, 1, cg, { t: 0.11, caps: [0, 1], span: 10 }), Km.place(VF0, 0.7, 0, cg, V3()), Km.place(VF1, 0.7, 0, cg, V3()), this.root, fM);
       // ---- engines: GEnx-type nacelles with chevron nozzles, on pylons ----
       const nacM = new THREE.MeshPhysicalMaterial({ color: srgb(0xeceeef), roughness: 0.3, clearcoat: 0.7, metalness: 0.1 });
       const lipM = new THREE.MeshStandardMaterial({ color: srgb(0xd4d7da), metalness: 0.95, roughness: 0.18 });

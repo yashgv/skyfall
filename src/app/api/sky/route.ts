@@ -9,6 +9,7 @@
 // Only standard Request/Response are used, so the same file also runs outside Next for local testing.
 
 export const dynamic = 'force-dynamic';
+export const maxDuration = 30; // the runway list is a 4 MB download on a cold start
 
 type Json = Record<string, unknown>;
 type Entry = { t: number; body: string; status: number; pending?: Promise<Entry> };

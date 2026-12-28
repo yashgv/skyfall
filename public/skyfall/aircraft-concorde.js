@@ -97,16 +97,18 @@
         this.parts.elevons.push({ h: Km.hinged(g, hA, hB, this.root, wingS), s });
       }
       // ---- fin and rudder ----
-      const finTex = canvasTex(512, 512, (c, w, h) => {
+      const VF0 = { vert: true, y: 1.5, d: 44.0, c: 13.0, t: 0.035 }, VF1 = { vert: true, y: 6.0, d: 51.5, c: 5.2, t: 0.035 };
+      const finTex = canvasTex(1024, 1024, (c, w, h) => {
+        if (this.liv.name === 'SKYFALL') { c.fillStyle = navy; c.fillRect(0, 0, w, h); K.Brand.fin(c, w, h, VF0, VF1, { r: 0.2, y: 0.46 }); return; }
+        c.scale(w / 512, h / 512); w = h = 512;
         c.fillStyle = '#f7f7f5'; c.fillRect(0, 0, w, h);
         c.fillStyle = navy; c.beginPath(); c.moveTo(0, h * 0.95); c.bezierCurveTo(w * 0.4, h * 0.8, w * 0.7, h * 0.45, w, h * 0.1); c.lineTo(w, h); c.lineTo(0, h); c.closePath(); c.fill();
         c.fillStyle = amber; c.beginPath(); c.moveTo(0, h * 0.9); c.bezierCurveTo(w * 0.4, h * 0.75, w * 0.7, h * 0.4, w, h * 0.04); c.lineTo(w, h * 0.09); c.bezierCurveTo(w * 0.7, h * 0.45, w * 0.4, h * 0.8, 0, h * 0.94); c.closePath(); c.fill();
         c.strokeStyle = navy; c.lineWidth = 12; c.beginPath(); c.arc(w * 0.42, h * 0.5, w * 0.13, 0, Math.PI * 2); c.stroke();
       }, { flipY: false });
       const fM = new THREE.MeshPhysicalMaterial({ map: finTex, roughness: 0.3, clearcoat: 0.75 });
-      const VF0 = { vert: true, y: 1.5, d: 44.0, c: 13.0, t: 0.035 }, VF1 = { vert: true, y: 6.0, d: 51.5, c: 5.2, t: 0.035 };
-      this.add(new THREE.Mesh(Km.panel(VF0, VF1, 0, 0.74, cg, { t: 0.035, caps: [1] }), fM));
-      this.parts.rudder = Km.hinged(Km.panel(VF0, VF1, 0.74, 1, cg, { t: 0.035, caps: [0, 1] }), Km.place(VF0, 0.74, 0, cg, V3()), Km.place(VF1, 0.74, 0, cg, V3()), this.root, fM);
+      this.add(new THREE.Mesh(Km.panel(VF0, VF1, 0, 0.74, cg, { t: 0.035, caps: [1], span: 10 }), fM));
+      this.parts.rudder = Km.hinged(Km.panel(VF0, VF1, 0.74, 1, cg, { t: 0.035, caps: [0, 1], span: 10 }), Km.place(VF0, 0.74, 0, cg, V3()), Km.place(VF1, 0.74, 0, cg, V3()), this.root, fM);
       // ---- engines: two boxy nacelles, two Olympus 593s each, intakes ahead, nozzles past the trailing edge ----
       const nacM = new THREE.MeshPhysicalMaterial({ color: srgb(0xe9ebec), roughness: 0.34, clearcoat: 0.6, metalness: 0.08 });
       const nozM = new THREE.MeshStandardMaterial({ color: srgb(0x6b645c), metalness: 0.85, roughness: 0.4 });

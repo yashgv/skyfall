@@ -20,6 +20,9 @@
 # production
 /build
 
+# trailer masters (over GitHub's 100 MB file limit)
+/teaser/*.mp4
+
 # misc
 .DS_Store
 *.pem
